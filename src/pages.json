@@ -1,0 +1,118 @@
+{
+	"pages": [
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "汉字认字量检测",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/test/test",
+			"style": {
+				"navigationBarTitleText": "检测中",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/result/result",
+			"style": {
+				"navigationBarTitleText": "检测结果",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/history-detail/history-detail",
+			"style": {
+				"navigationBarTitleText": "历史详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/ai-assistant/ai-assistant",
+			"style": {
+				"navigationBarTitleText": "AI助手",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/vocabulary-notebook/vocabulary-notebook",
+			"style": {
+				"navigationBarTitleText": "生字本",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/science-principle/science-principle",
+			"style": {
+				"navigationBarTitleText": "识字量测试科学原理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/literacy-advice/literacy-advice",
+			"style": {
+				"navigationBarTitleText": "识字学习建议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/literacy-advice-5-6/literacy-advice-5-6",
+			"style": {
+				"navigationBarTitleText": "5-6岁识字学习建议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/literacy-advice-transition/literacy-advice-transition",
+			"style": {
+				"navigationBarTitleText": "幼小衔接识字学习建议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/literacy-advice-grade-1-2/literacy-advice-grade-1-2",
+			"style": {
+				"navigationBarTitleText": "1-2年级识字学习建议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/literacy-advice-grade-3-4/literacy-advice-grade-3-4",
+			"style": {
+				"navigationBarTitleText": "3-4年级识字学习建议",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "汉字认字量检测",
+		"navigationBarBackgroundColor": "#667eea",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"custom": true,
+		"color": "#364153",
+		"selectedColor": "#ffffff",
+		"backgroundColor": "rgba(255, 255, 255, 0.95)",
+		"borderStyle": "white",
+		"list": [
+			{
+				"pagePath": "pages/home/home",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的"
+			}
+		]
+	}
+}

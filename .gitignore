@@ -1,0 +1,82 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+
+# =====================
+# Build output
+# =====================
+dist/
+# uni-app 各平台编译产物
+unpackage/
+
+# =====================
+# Environment variables (contains sensitive information)
+# =====================
+.env
+.env.local
+.env.*.local
+# 保留示例文件
+!.env.example
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =====================
+# OS generated files
+# =====================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =====================
+# Editor / IDE directories and files
+# =====================
+.idea/
+.vscode/
+.codebuddy/
+.workbuddy/
+# CodeBuddy 生成的资源文件（项目静态资源应使用 src/static/）
+/assets/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-workspace
+*.sublime-project
+# 小程序AI Skill验证目录
+cli-agent-run/
+
+# =====================
+# Vite
+# =====================
+*.local
+
+# =====================
+# uni-app / 微信小程序开发工具
+# =====================
+# 微信开发者工具项目配置（自动生成）
+project.private.config.json
+
+# =====================
+# Testing
+# =====================
+coverage/
+.nyc_output/
+
+# =====================
+# Misc
+# =====================
+*.tgz
+*.zip
+*.tar.gz
